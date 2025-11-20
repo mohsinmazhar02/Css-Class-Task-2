@@ -1,0 +1,66 @@
+body {
+    background: #e7eff8;
+    font-family: Arial;
+    text-align: center;
+}
+
+.container {
+    width: 100%;
+    margin-top: 100px;
+}
+
+.card {
+    width: 280px;
+    background: #dddddd8e;
+    display: inline-block;
+    margin: 15px;
+    padding: 10px;
+    vertical-align: top;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    border-radius: 8px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+    margin-top: 10px;
+     margin-left: -100px;
+    margin-right: 120px;
+}
+
+.tag-dev { background: #ffd6e3; }
+.tag-des { background: #d6f2ff; }
+.tag-edit { background: #d1ffc9; }
+
+.card p {
+    text-align: left;
+    margin: 10px 0;
+}
+
+.arrow {
+    width: 28px;
+    height: 28px;
+    border: 2px solid black;
+    border-radius: 50%;
+    display: inline-block;
+    line-height: 28px;
+    font-size: 16px;
+    margin-top: 10px;
+    margin-left: -100px;
+    margin-right: 120px;
+}
+
+.title {
+    background: #444;
+    color: white;
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 10px;
+    margin-top: 40px;
+}
